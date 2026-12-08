@@ -1,0 +1,329 @@
+main {
+  max-width: 720px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+h1 {
+  font-size: 1.9rem;
+  margin-bottom: 0.4rem;
+}
+
+.rezumat {
+  color: #4b5563;
+  margin-top: 0;
+  margin-bottom: 1.2rem;
+}
+
+.formular {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.formular input {
+  flex: 1;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #c3c7cf;
+  border-radius: 7px;
+  font: inherit;
+  min-width: 0;
+}
+
+button {
+  padding: 0.5rem 0.9rem;
+  border: none;
+  border-radius: 7px;
+  background: #5b3fd9;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.info {
+  padding: 0.8rem;
+  border-radius: 9px;
+  background: #f3f4f6;
+}
+
+/* --- Stilurile cerute la Exercițiul 1e --- */
+.lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  border: 1px solid #d8dbe0;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.card h3 {
+  margin: 0 0 0.3rem 0;
+}
+
+.card .tara,
+.card .zile {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.card button {
+  margin-top: 1rem;
+  width: 100%;
+}
+
+.card.vizitat {
+  background: #f0fdf4;
+  border-color: #86efac;
+}
+
+.card.vizitat button {
+  background: #16a34a;
+}
+
+.card button.btn-delete {
+  margin-top: 0.5rem;
+  background: #dc2626;
+}
+
+.card button.btn-delete:hover {
+  background: #b91c1c;
+}
+
+/* --- Laboratorul 4: Reguli formular si cautare --- */
+.formular {
+  align-items: flex-start;
+}
+
+.camp {
+  flex: 1;
+  min-width: 0;
+}
+
+.camp input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.cautare {
+  margin-bottom: 1.2rem;
+}
+
+.cautare input {
+  width: 100%;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #c3c7cf;
+  border-radius: 7px;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+/* --- Laboratorul 4 Ex. 3d: Stilurile starilor si formularului --- */
+.stare {
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  background: #eff6ff;
+  color: #1e40af;
+  margin-bottom: 1rem;
+}
+
+.stare.eroare {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.formular input.invalid {
+  border-color: #ef4444;
+  background: #fff5f5;
+}
+
+.eroare-camp {
+  margin: 0.25rem 0 0 0;
+  font-size: 0.8rem;
+  color: #dc2626;
+}
+
+button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.gol {
+  padding: 2rem;
+  border: 2px dashed #d1d5db;
+  border-radius: 10px;
+  text-align: center;
+  color: #6b7280;
+  margin: 1.5rem 0;
+}
+
+.panou {
+  margin-bottom: 1.4rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid #d8dbe0;
+  border-radius: 10px;
+}
+
+.panou h2 {
+  margin-bottom: 0.6rem;
+  font-size: 1.1rem;
+}
+
+.panou label {
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.panou input {
+  width: 70px;
+  padding: 0.3rem 0.5rem;
+  border: 1px solid #c3c7cf;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.panou ul {
+  margin: 0.7rem 0 0 0;
+  padding-left: 1.1rem;
+  color: #4b5563;
+  font-size: 0.95rem;
+}
+
+/* ===== Laboratorul 6 ===== */
+.poarta {
+  max-width: 360px;
+  margin: 4rem auto;
+  padding: 0 1rem;
+}
+.poarta .subtitlu {
+  color: #4b5563;
+  margin-bottom: 1.6rem;
+}
+.taburi {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 1.2rem;
+}
+.taburi button {
+  flex: 1;
+  background: #f1f1f4;
+  color: #4b5563;
+}
+.taburi button.activ {
+  background: #5b3fd9;
+  color: #fff;
+}
+.poarta label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+.poarta input {
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 1rem;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #c3c7cf;
+  border-radius: 7px;
+  font: inherit;
+}
+.poarta button[type='submit'] {
+  width: 100%;
+}
+.poarta .indiciu {
+  margin: -0.7rem 0 1rem;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+.poarta .eroare {
+  margin: 0 0 1rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 7px;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 0.9rem;
+}
+.poarta .separator {
+  margin: 1.4rem 0 0.8rem;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 0.9rem;
+}
+.poarta button.vizitator {
+  width: 100%;
+  background: #fff;
+  border: 1px solid #c3c7cf;
+  color: #374151;
+}
+.poarta .nota {
+  margin-top: 0.7rem;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+.bara-cont {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.2rem;
+  padding: 0.6rem 0.8rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  font-size: 0.9rem;
+}
+.bara-cont .insigna {
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.bara-cont .insigna.cont {
+  background: #ddd6fe;
+  color: #4338ca;
+}
+.bara-cont .insigna.vizitator {
+  background: #e5e7eb;
+  color: #4b5563;
+}
+.bara-cont .cine {
+  flex: 1;
+  color: #374151;
+}
+.bara-cont button {
+  padding: 0.35rem 0.8rem;
+  font-size: 0.85rem;
+}
+.doar-citire {
+  margin-bottom: 1.5rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px dashed #c3c7cf;
+  border-radius: 7px;
+  background: #fafafa;
+  color: #4b5563;
+  font-size: 0.9rem;
+}
+.card .eticheta {
+  display: inline-block;
+  margin: 0;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: #f1f1f4;
+  color: #6b7280;
+  font-size: 0.82rem;
+}
+.card.vizitat .eticheta {
+  background: #dcfce7;
+  color: #15803d;
+}
+.card button.sterge {
+  margin-top: 0.4rem;
+  border: 1px solid #b91c1c;
+  background: #fff;
+  color: #b91c1c;
+}
